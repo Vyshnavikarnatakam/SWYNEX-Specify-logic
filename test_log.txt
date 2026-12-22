@@ -1,0 +1,7 @@
+Execution evidence from local Python reference implementation
+Implementation: logic_spec.py
+No hardware/HDL simulator was used; these are software-level checks.
+
+V01: Normal input | expected: Output = 1 | observed: Output = 1 | result: PASS
+V02: Missing input_b | expected: Reject with missing-input validation error | observed: Rejected: Missing input: input_b | result: PASS
+V03: Invalid reset value | expected: Reject with binary-range validation error | observed: Rejected: Invalid reset: expected 0 or 1, got 2 | result: PASS

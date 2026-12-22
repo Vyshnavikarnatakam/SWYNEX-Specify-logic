@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V01,Normal input,Output = 1,Output = 1,PASS,test_log.txt
+V02,Missing input_b,Reject with missing-input validation error,Rejected: Missing input: input_b,PASS,test_log.txt
+V03,Invalid reset value,Reject with binary-range validation error,"Rejected: Invalid reset: expected 0 or 1, got 2",PASS,test_log.txt
